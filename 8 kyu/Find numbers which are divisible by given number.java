@@ -31,7 +31,6 @@ public class EvenNumbers {
     List<Integer> divisibleNumbersList = new ArrayList<>();
     for (int i = 0; i < numbers.length; i++) {
       if (numbers[i] % divider == 0) {
-//         System.out.println(numbers[i]);
         divisibleNumbersList.add(numbers[i]);
       }
     }
