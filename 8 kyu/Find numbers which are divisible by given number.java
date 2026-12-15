@@ -34,7 +34,6 @@ public class EvenNumbers {
         divisibleNumbersList.add(numbers[i]);
       }
     }
-    System.out.println(divisibleNumbersList);
     
     int[] divisibleNumbers = new int[divisibleNumbersList.size()];
 
